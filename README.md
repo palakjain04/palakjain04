@@ -30,8 +30,7 @@ I care most about **reliable AI**: systems grounded in real data, with semantic 
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[COSMOS](https://github.com/palakjain04/Cosmos-code)** | Space research explorer over 10,000+ real papers from OpenAlex: hybrid semantic search, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. Refreshes itself every week. | TypeScript · React · FastAPI · FAISS · RAG |
-| **[Northline shopping assistant](https://github.com/palakjain04/northline-shopping-assistant)** | AI shopping assistant for a demo riding-gear store. Finds products from natural language, builds rider kits and compares gear, using only facts its tools return. | Next.js · Gemini · Conversational Agents · Cloud Run · Agent Search |
+| **[COSMOS](https://github.com/palakjain04/Cosmos-code)** | Space research explorer: search by meaning, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app). | TypeScript · React · FastAPI · FAISS · RAG |
 | **[Inventory & supply chain analysis](https://github.com/palakjain04/Inventory-Management-and-supply-chain-analysis)** | Inventory optimisation and demand forecasting, from ARIMA to VAR/VARMA and SVR, with before-and-after Power BI dashboards. | Python · statsmodels · scikit-learn · Power BI |
 
 ### Certifications · 3x Google Cloud certified
