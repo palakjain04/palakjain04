@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://pj-nine-dusky.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-pj--nine--dusky.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/palak-jain-06a75a218"><img src="https://img.shields.io/badge/LinkedIn-palak--jain-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.credly.com/users/palak-jain.eed8d060/"><img src="https://img.shields.io/badge/Credly-Certifications-FF6B00?style=flat-square&logo=credly&logoColor=white" alt="Credly"/></a>
-  <a href="mailto:palakjain8844@gmail.com"><img src="https://img.shields.io/badge/Email-palakjain8844%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://pj-nine-dusky.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/palak-jain-06a75a218"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.credly.com/users/palak-jain.eed8d060/"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
+  <a href="mailto:palakjain8844@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
