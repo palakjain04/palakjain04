@@ -15,38 +15,31 @@
 ---
 
 <p align="center">
-  <img src="assets/story.svg" width="100%" alt="My story as a signal: hooked on AI, Neuralink, EEG and BCI research, production AI at Tatvic, and COSMOS"/>
+  <img src="assets/story.svg" width="100%" alt="My journey as a signal: curiosity, creativity, discipline, impact, achievement, downfall, depth, acceleration"/>
 </p>
 
 ## The story so far
 
-#### `CH.01` &nbsp; Hooked on AI
-I was hooked on AI long before I studied it. So I went and studied it: a B.Tech at Indore Institute of Science & Technology (2021–2025).
+#### `CH.01` &nbsp; Curiosity
+I was hooked on AI long before I studied it. I wanted to know how a machine learns anything at all, so I went and studied it: a B.Tech at Indore Institute of Science & Technology (2021–2025).
 
-#### `CH.02` &nbsp; The Neuralink moment
-Then Neuralink caught my imagination. Machines that can read the brain? I had to know how that works.
+#### `CH.02` &nbsp; Creativity
+I learned by building. Forecasting demand, working out how much stock to order and when, and turning raw numbers into dashboards someone could actually use.
 
-#### `CH.03` &nbsp; Listening to the brain
-That curiosity turned into a year as a **brain–computer interface research assistant** (2023–24). I used machine learning and signal processing on multichannel EEG to study what the brain does during voluntary actions, and left with the question I still work on every day: *how do you pull signal out of noise?*
+> **[Inventory & supply chain analysis](https://github.com/palakjain04/Inventory-Management-and-supply-chain-analysis)** · decide what to reorder and when, and forecast demand, with before-and-after Power BI dashboards.
 
-#### `CH.04` &nbsp; Taking AI to production
-I built supply-chain dashboards and AI voice agents that called businesses on their own. Since 2025 I've been a **Data Scientist at Tatvic Analytics**, building production AI on **Google Cloud**:
+#### `CH.03` &nbsp; Discipline
+A year as a **brain–computer interface research assistant** (2023–24) taught me rigour. Multichannel EEG is noisy, so you measure carefully, test properly, and only then claim anything. The question I left with still drives my work: *how do you pull signal out of noise?*
+
+#### `CH.04` &nbsp; Impact
+Then the work started reaching real people. Supply-chain dashboards for client operations, AI voice agents that called businesses on their own, and since 2025, production AI on **Google Cloud** as a **Data Scientist at Tatvic Analytics**:
 
 - **Recommendation systems** for news publishers, in Hindi, English and Marathi. One became a [Google News Initiative case study](https://newsinitiative.withgoogle.com/resources/stories/how-mathrubhumi-achieved-a-41-increase-in-views-per-user/).
 - **Agentic AI** with Google's Agent Development Kit that automates work across data science, data engineering and cloud teams.
 - **Conversational analytics** that lets anyone ask BigQuery a question in plain English.
 
-#### `CH.05` &nbsp; The side quest
-After hours I build things for the questions I can't stop asking.
-
-| Project | What you can do with it | Built with |
-|---|---|---|
-| **[COSMOS](https://github.com/palakjain04/Cosmos-code)** | Explore space research by meaning: search, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app). | TypeScript · React · FastAPI · FAISS · RAG |
-| **[Inventory & supply chain analysis](https://github.com/palakjain04/Inventory-Management-and-supply-chain-analysis)** | Decide how much stock to order and when, and forecast demand, with before-and-after Power BI dashboards. | Python · statsmodels · scikit-learn · Power BI |
-
-## Where I am now
-
-**4x Google Cloud certified**, and I care most about **reliable AI**: systems grounded in real data, with semantic models underneath, so the answers can be trusted.
+#### `CH.05` &nbsp; Achievement
+**4x Google Cloud certified**, one exam at a time.
 
 <p>
   <a href="https://www.credly.com/badges/9e7e2e83-d040-41a5-9aeb-63f2e8303d50/public_url"><img src="https://images.credly.com/size/110x110/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" width="80" alt="Google Cloud Professional Machine Learning Engineer"/></a>
@@ -56,9 +49,20 @@ After hours I build things for the questions I can't stop asking.
   <a href="https://www.credly.com/badges/c007862a-24ec-49ae-bb27-80814d850671/public_url"><img src="https://images.credly.com/images/44bd72a6-e2dd-41f6-aa47-01e904f6fc3b/blob" width="80" alt="Certified Partner Specialist: Gemini Deployment"/></a>
 </p>
 
-**Google Cloud** Professional Machine Learning Engineer · Professional Data Engineer · Generative AI Leader · Certified Partner Specialist in Gemini Agent Development and Gemini Deployment
+Professional Machine Learning Engineer · Professional Data Engineer · Generative AI Leader · Certified Partner Specialist in Gemini Agent Development and Gemini Deployment
 
-### Tools I reach for
+#### `CH.06` &nbsp; Downfall
+Not every chapter goes up. Some plans didn't work out, and I had to find my footing again. It's the part of the signal that dips, and I'd rather show it than pretend the line only climbs.
+
+#### `CH.07` &nbsp; Depth
+So I went deeper instead of wider: one hard problem, built end to end, on my own time.
+
+> **[COSMOS](https://github.com/palakjain04/Cosmos-code)** · explore space research by meaning: search, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app)
+
+#### `CH.08` &nbsp; Acceleration
+This is the chapter I'm in. Agents that do real work, knowledge graphs, and language tech for India's many languages, built faster and with more care than before. I care most about **reliable AI**: systems grounded in real data, so the answers can be trusted.
+
+## Tools I reach for
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,gcp,docker,git,ts,react,fastapi,flask,opencv&perline=12" alt="Python, TensorFlow, PyTorch, scikit-learn, Google Cloud, Docker, Git, TypeScript, React, FastAPI, Flask, OpenCV"/>
@@ -71,11 +75,11 @@ After hours I build things for the questions I can't stop asking.
 
 ## Next chapter
 
-Still being written. I'm curious about knowledge graphs, agents that do real work, and language tech for India's many languages. If you're building something in that space, [say hi](mailto:palakjain8844@gmail.com).
+Still being written. If you're building something in this space, [say hi](mailto:palakjain8844@gmail.com).
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakjain04/palakjain04/output/snake-lavender-dark.svg" />
-    <img alt="Palak's contribution graph being eaten by a lavender snake" src="https://raw.githubusercontent.com/palakjain04/palakjain04/output/snake-lavender.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakjain04/palakjain04/output/comet-dark.svg" />
+    <img alt="Comet run: a comet sweeps across my last year of contributions and turns each active day into a star" src="https://raw.githubusercontent.com/palakjain04/palakjain04/output/comet-light.svg" />
   </picture>
 </p>
