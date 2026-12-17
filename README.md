@@ -14,26 +14,39 @@
 
 ---
 
-### About me
+<p align="center">
+  <img src="assets/story.svg" width="100%" alt="My story as a signal: hooked on AI, Neuralink, EEG and BCI research, production AI at Tatvic, and COSMOS"/>
+</p>
 
-I was hooked on AI long before I studied it. Then Neuralink caught my imagination, and the idea of machines that can read the brain pulled me into **EEG signals and brain–computer interfaces**. As a research assistant I used machine learning to study what the brain does during voluntary actions, and I've been chasing the same question ever since: *how do you pull signal out of noise?*
+## The story so far
 
-Today I'm a **Data Scientist at Tatvic Analytics**, building production AI on **Google Cloud**:
+#### `CH.01` &nbsp; Hooked on AI
+I was hooked on AI long before I studied it. So I went and studied it: a B.Tech at Indore Institute of Science & Technology (2021–2025).
 
-- **Recommendation systems** for enterprise news publishers, in Hindi, English and Marathi. One of them became a [Google News Initiative case study](https://newsinitiative.withgoogle.com/resources/stories/how-mathrubhumi-achieved-a-41-increase-in-views-per-user/).
+#### `CH.02` &nbsp; The Neuralink moment
+Then Neuralink caught my imagination. Machines that can read the brain? I had to know how that works.
+
+#### `CH.03` &nbsp; Listening to the brain
+That curiosity turned into a year as a **brain–computer interface research assistant** (2023–24). I used machine learning and signal processing on multichannel EEG to study what the brain does during voluntary actions, and left with the question I still work on every day: *how do you pull signal out of noise?*
+
+#### `CH.04` &nbsp; Taking AI to production
+I built supply-chain dashboards and AI voice agents that called businesses on their own. Since 2025 I've been a **Data Scientist at Tatvic Analytics**, building production AI on **Google Cloud**:
+
+- **Recommendation systems** for news publishers, in Hindi, English and Marathi. One became a [Google News Initiative case study](https://newsinitiative.withgoogle.com/resources/stories/how-mathrubhumi-achieved-a-41-increase-in-views-per-user/).
 - **Agentic AI** with Google's Agent Development Kit that automates work across data science, data engineering and cloud teams.
 - **Conversational analytics** that lets anyone ask BigQuery a question in plain English.
 
-I care most about **reliable AI**: systems grounded in real data, with semantic models underneath, so the answers can be trusted.
+#### `CH.05` &nbsp; The side quest
+After hours I build things for the questions I can't stop asking.
 
-### Featured work
-
-| Project | What it does | Built with |
+| Project | What you can do with it | Built with |
 |---|---|---|
-| **[COSMOS](https://github.com/palakjain04/Cosmos-code)** | Space research explorer: search by meaning, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app). | TypeScript · React · FastAPI · FAISS · RAG |
-| **[Inventory & supply chain analysis](https://github.com/palakjain04/Inventory-Management-and-supply-chain-analysis)** | Inventory optimisation and demand forecasting, from ARIMA to VAR/VARMA and SVR, with before-and-after Power BI dashboards. | Python · statsmodels · scikit-learn · Power BI |
+| **[COSMOS](https://github.com/palakjain04/Cosmos-code)** | Explore space research by meaning: search, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app). | TypeScript · React · FastAPI · FAISS · RAG |
+| **[Inventory & supply chain analysis](https://github.com/palakjain04/Inventory-Management-and-supply-chain-analysis)** | Decide how much stock to order and when, and forecast demand, with before-and-after Power BI dashboards. | Python · statsmodels · scikit-learn · Power BI |
 
-### Certifications · 4x Google Cloud certified
+## Where I am now
+
+**4x Google Cloud certified**, and I care most about **reliable AI**: systems grounded in real data, with semantic models underneath, so the answers can be trusted.
 
 <p>
   <a href="https://www.credly.com/badges/9e7e2e83-d040-41a5-9aeb-63f2e8303d50/public_url"><img src="https://images.credly.com/size/110x110/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" width="80" alt="Google Cloud Professional Machine Learning Engineer"/></a>
@@ -41,17 +54,22 @@ I care most about **reliable AI**: systems grounded in real data, with semantic 
   <a href="https://www.credly.com/badges/7a81adef-72f9-4d60-b2be-5686c20a3daa/public_url"><img src="https://images.credly.com/size/110x110/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="80" alt="Google Cloud Generative AI Leader"/></a>
 </p>
 
-**Google Cloud** Professional Machine Learning Engineer · Professional Data Engineer · Generative AI Leader · Partner Specialist in Gemini Agent Development and Gemini Deployment, plus [more skill badges on Credly](https://www.credly.com/users/palak-jain.eed8d060/).
+**Google Cloud** Professional Machine Learning Engineer · Professional Data Engineer · Generative AI Leader · Certified Partner Specialist in Gemini Agent Development and Gemini Deployment
 
-### Toolbox
+### Tools I reach for
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,gcp,docker,git,ts,react,fastapi,flask,opencv&perline=12" alt="Python, TensorFlow, PyTorch, scikit-learn, Google Cloud, Docker, Git, TypeScript, React, FastAPI, Flask, OpenCV"/>
+</p>
 
 **AI / ML** · Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, LLMOps<br/>
 **Agents & LLMs** · Agent Development Kit, LangChain, AutoGen, Gemini, RAG, embeddings<br/>
 **Google Cloud** · BigQuery, Vertex AI, BigQuery ML, Cloud Run, Gemini Enterprise, Conversational BI<br/>
-**Python** · Pandas, NumPy, scikit-learn, TensorFlow, PyTorch, PySpark, XGBoost, Prophet<br/>
-**Data & BI** · SQL, ETL/ELT, data modeling, Databricks, Power BI, Tableau, Looker Studio
+**Data & BI** · SQL, ETL/ELT, data modeling, Databricks, PySpark, Power BI, Tableau, Looker Studio
 
----
+## Next chapter
+
+Still being written. I'm curious about knowledge graphs, agents that do real work, and language tech for India's many languages. If you're building something in that space, [say hi](mailto:palakjain8844@gmail.com).
 
 <p align="center">
   <picture>
@@ -59,5 +77,3 @@ I care most about **reliable AI**: systems grounded in real data, with semantic 
     <img alt="Palak's contribution graph being eaten by a lavender snake" src="https://raw.githubusercontent.com/palakjain04/palakjain04/output/snake-lavender.svg" />
   </picture>
 </p>
-
-<p align="center"><i>Currently curious about:</i> knowledge graphs, agents that do real work, and language tech for India's many languages.</p>
