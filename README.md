@@ -33,7 +33,7 @@ I care most about **reliable AI**: systems grounded in real data, with semantic 
 | **[COSMOS](https://github.com/palakjain04/Cosmos-code)** | Space research explorer: search by meaning, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app). | TypeScript · React · FastAPI · FAISS · RAG |
 | **[Inventory & supply chain analysis](https://github.com/palakjain04/Inventory-Management-and-supply-chain-analysis)** | Inventory optimisation and demand forecasting, from ARIMA to VAR/VARMA and SVR, with before-and-after Power BI dashboards. | Python · statsmodels · scikit-learn · Power BI |
 
-### Certifications · 3x Google Cloud certified
+### Certifications · 4x Google Cloud certified
 
 <p>
   <a href="https://www.credly.com/badges/9e7e2e83-d040-41a5-9aeb-63f2e8303d50/public_url"><img src="https://images.credly.com/size/110x110/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" width="80" alt="Google Cloud Professional Machine Learning Engineer"/></a>
