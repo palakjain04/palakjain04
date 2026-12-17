@@ -53,4 +53,11 @@ I care most about **reliable AI**: systems grounded in real data, with semantic 
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakjain04/palakjain04/output/snake-lavender-dark.svg" />
+    <img alt="Palak's contribution graph being eaten by a lavender snake" src="https://raw.githubusercontent.com/palakjain04/palakjain04/output/snake-lavender.svg" />
+  </picture>
+</p>
+
 <p align="center"><i>Currently curious about:</i> knowledge graphs, agents that do real work, and language tech for India's many languages.</p>
