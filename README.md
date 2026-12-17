@@ -52,8 +52,8 @@ After hours I build things for the questions I can't stop asking.
   <a href="https://www.credly.com/badges/9e7e2e83-d040-41a5-9aeb-63f2e8303d50/public_url"><img src="https://images.credly.com/size/110x110/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" width="80" alt="Google Cloud Professional Machine Learning Engineer"/></a>
   <a href="https://www.credly.com/badges/7d48624f-8055-42c3-acf7-265e30335585/public_url"><img src="https://images.credly.com/size/110x110/images/2d613ff8-8879-430b-b2d8-925fa29785e8/image.png" width="80" alt="Google Cloud Professional Data Engineer"/></a>
   <a href="https://www.credly.com/badges/7a81adef-72f9-4d60-b2be-5686c20a3daa/public_url"><img src="https://images.credly.com/size/110x110/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="80" alt="Google Cloud Generative AI Leader"/></a>
-  <a href="https://www.credly.com/badges/3686a605-1bc2-4e78-b02b-0e80e240c3ba/public_url"><img src="https://images.credly.com/size/110x110/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob" width="80" alt="Certified Partner Specialist: Gemini Agent Development"/></a>
-  <a href="https://www.credly.com/badges/c007862a-24ec-49ae-bb27-80814d850671/public_url"><img src="https://images.credly.com/size/110x110/images/44bd72a6-e2dd-41f6-aa47-01e904f6fc3b/blob" width="80" alt="Certified Partner Specialist: Gemini Deployment"/></a>
+  <a href="https://www.credly.com/badges/3686a605-1bc2-4e78-b02b-0e80e240c3ba/public_url"><img src="https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob" width="80" alt="Certified Partner Specialist: Gemini Agent Development"/></a>
+  <a href="https://www.credly.com/badges/c007862a-24ec-49ae-bb27-80814d850671/public_url"><img src="https://images.credly.com/images/44bd72a6-e2dd-41f6-aa47-01e904f6fc3b/blob" width="80" alt="Certified Partner Specialist: Gemini Deployment"/></a>
 </p>
 
 **Google Cloud** Professional Machine Learning Engineer · Professional Data Engineer · Generative AI Leader · Certified Partner Specialist in Gemini Agent Development and Gemini Deployment
