@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pj-nine-dusky.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://pj-profile.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/palak-jain-06a75a218"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.credly.com/users/palak-jain.eed8d060/"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="mailto:palakjain8844@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -57,7 +57,7 @@ Not every chapter goes up. Some plans didn't work out, and I had to find my foot
 #### `CH.07` &nbsp; Depth
 So I went deeper instead of wider: one hard problem, built end to end, on my own time.
 
-> **[COSMOS](https://github.com/palakjain04/Cosmos-code)** · explore space research by meaning: search, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://cosmos-code-frontend.vercel.app)
+> **[COSMOS](https://github.com/palakjain04/Cosmos-code)** · explore space research by meaning: search, an interactive knowledge graph, trend and research-gap signals, and an assistant that cites its sources. [Live demo](https://pjcosmos.vercel.app)
 
 #### `CH.08` &nbsp; Acceleration
 This is the chapter I'm in. Agents that do real work, knowledge graphs, and language tech for India's many languages, built faster and with more care than before. I care most about **reliable AI**: systems grounded in real data, so the answers can be trusted.
