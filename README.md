@@ -8,8 +8,8 @@
 <p align="center">
   <a href="https://pj-profile.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/palak-jain-06a75a218"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://medium.com/@palakjain8844"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://www.kaggle.com/p0plu04"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="https://medium.com/@palakjain314159"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://www.kaggle.com/datasets/PalakJain314159"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="https://www.credly.com/users/palak-jain.eed8d060/"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="mailto:palakjain8844@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -77,7 +77,7 @@ This is the chapter I'm in. Agents that do real work, knowledge graphs, and lang
 
 ## Next chapter
 
-Still being written. I write about data and AI on [Medium](https://medium.com/@palakjain8844), and if you're building something in this space, [say hi](mailto:palakjain8844@gmail.com).
+Still being written. I write about data and AI on [Medium](https://medium.com/@palakjain314159), and if you're building something in this space, [say hi](mailto:palakjain8844@gmail.com).
 
 <p align="center">
   <picture>
